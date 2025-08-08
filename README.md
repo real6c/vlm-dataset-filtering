@@ -2,6 +2,9 @@
 
 A simple image filtering tool that uses Vision Language Models (VLM) via Ollama to analyze images for dataset quality assessment.
 
+**Note**
+This tool is part of a larger project for creating a web-scraped image dataset for training YOLO models. The full project is available [on HuggingFace](https://huggingface.co/datasets/lreal/BingRecycle40k).
+
 ## Overview
 
 This tool processes images using VLM models to evaluate them based on specific criteria for training dataset quality. It's designed to handle large datasets efficiently with memory management optimizations.
