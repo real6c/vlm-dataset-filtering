@@ -1,0 +1,6 @@
+For the following questions answer yes/no
+
+1. Does this image contain a(n) [class_name], and no other objects that are not a(n) [class_name]?    
+2. Does the image have a white background with no patterns/items in the background?
+3. Does this image appear to NOT be a drawing, illustration, or clipart?
+4. Does this image not contain any large watermarks, blemishes, or computer-generated text?
